@@ -11,5 +11,7 @@ Using the Serial Monitor
 1. það segir hversu hrat þetta á að miðla og ef maður breytir því þá breytist ekkert nema að þú breytir kóðanum
 
 Photoresistor
-1. 
+1. analogWrite () tekur tvö rök, pinnanúmerið (9 í okkar tilfelli) og gildið sem á að skrifa, sem ætti að vera á milli 0 og 255. Inline fallið
+
+
 
