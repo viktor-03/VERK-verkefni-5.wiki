@@ -13,5 +13,7 @@ Using the Serial Monitor
 Photoresistor
 1. analogWrite () tekur tvö rök, pinnanúmerið (9 í okkar tilfelli) og gildið sem á að skrifa, sem ætti að vera á milli 0 og 255. Inline fallið
 
+sonic
+1. [kóði](https://github.com/viktor-03/VERK-verkefni-5/blob/master/sonic.ino)
 
 
