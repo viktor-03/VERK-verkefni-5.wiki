@@ -8,6 +8,8 @@ Potentiometer
 2. ljósið verður annaðhvort mjög hrat eða mjög hækt
 
 Using the Serial Monitor
-1. það segir hversu hrat þetta á að miðla 
+1. það segir hversu hrat þetta á að miðla og ef maður breytir því þá breytist ekkert nema að þú breytir kóðanum
 
+Photoresistor
+1. 
 
