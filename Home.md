@@ -17,9 +17,20 @@ sonic
 1. [kóði](https://github.com/viktor-03/VERK-verkefni-5/blob/master/sonic.ino)
 2. timeout er bara tíminn sem að hann býður áður en hann keyrir í gang.
 
+Mood Cue servo motor
+1. þeir eru notaðir til að draga úr spennufallinu þegar verið er að færa servomotorinn.
+2. servo mótorinn kemst bara í 180 gráður en ekki lengra
+
+Light Theremin (hátalari og ljósviðnám)
+1. Duty cycle eða orkuferill er brotaþoli á einu tímabili þar sem merki eða kerfi er virkt. Duty cycle er almennt gefin upp sem prósenta eða hlutfall. Duty cycle tengist á burt tíma, ekki tíðni. Hver tíðni hefur mismunandi tíma, hærra þýðir styttri tímar, lægri þýðir lengri tími
+
+2. Tíðni er mæld með fjölda hljóðbylgjum á einni sekúndu, sem kallast Hertz
+
+
 
 
 video
+
 [video1](https://youtu.be/otgB9AxXNIg) 
 
 [video2](https://youtu.be/CmhUqby-kIo)
