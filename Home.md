@@ -3,3 +3,11 @@ pushbutton
 2. svo að takkin virki 
 3. maður þarf að breyta [if (buttonState == HIGH)] yfir í [if (buttonState == LOW)]
 
+Potentiometer
+1. ADC er kerfi sem að tekur analog signal eins og hljóð og ljós
+2. ljósið verður annaðhvort mjög hrat eða mjög hækt
+
+Using the Serial Monitor
+1. það segir hversu hrat þetta á að miðla 
+
+
